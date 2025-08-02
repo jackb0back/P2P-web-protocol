@@ -4,7 +4,8 @@
   "description": "Proof of concept for using webRTC to communicate through decentralized networks instead of http",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
@@ -15,5 +16,10 @@
   "bugs": {
     "url": "https://github.com/jackb0back/P2P-web-protocol/issues"
   },
-  "homepage": "https://github.com/jackb0back/P2P-web-protocol#readme"
+  "homepage": "https://github.com/jackb0back/P2P-web-protocol#readme",
+  "dependencies": {
+    "electon": "^0.0.1-security",
+    "electron": "^37.2.5",
+    "ws": "^8.18.3"
+  }
 }
